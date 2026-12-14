@@ -1,0 +1,14 @@
+{
+  "name": "echoes-beyond",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/show.js --bundle --define:REVIEW=false --minify --target=chrome116 --legal-comments=inline --outfile=film.js"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
